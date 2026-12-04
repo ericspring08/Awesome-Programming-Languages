@@ -54,6 +54,7 @@ Please submit a issue [here](https://github.com/ericspring08/Awesome-Programming
 - [Swift](Languages/Swift.md) - Swift is a general-purpose, multi-paradigm, compiled programming language developed by Apple Inc. and the open-source community.
 - [TypeScript](Languages/TypeScript.md) - TypeScript is a free and open source programming language developed and maintained by Microsoft. It is a strict syntactical superset of JavaScript and adds optional static typing to the language.
 - [V](Languages/V.md) - V is a simple, fast, safe, compiled. For developing maintainable software. I can be compiled into c and is known for having a small footprint.
+- [Vi](Languages/Vi.md) - Vi is a beginner-friendly language for building mobile apps that compiles to React Native (Expo) for Android, iOS and the web; its IDE, Vi Studio, runs in the browser and on a phone.
 - [Vim Script](Languages/Vimscript.md) - Vimscript is a powerful scripting language that lets you modify and extend the Vim editor.
 - [Visual J++](Languages/VisualJPlusPlus.md) - Visual J++ is Microsoft's discontinued implementation of Java. Syntax, keywords, and grammatical conventions were the same as Java's.
 - [Zig](Languages/Zig.md) - Zig is a general-purpose programming language and toolchain for maintaining robust, optimal and reusable software.
