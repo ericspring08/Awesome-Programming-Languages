@@ -47,6 +47,7 @@ Please submit a issue [here](https://github.com/ericspring08/Awesome-Programming
 - [Python](Languages/Python.md) - Python is a programming language that lets you work more quickly and integrate your systems more effectively.
 - [Ruby](Languages/Ruby.md) - Ruby is an interpreted, high-level, general-purpose programming language which supports multiple programming paradigms. It was designed with an emphasis on programming productivity and simplicity.
 - [Rust](Languages/Rust.md) - Rust is a multi-paradigm programming language syntactically similar to c but with features such as memory safety and concurrency without the use of a garbage collector
+- [ScarScript](Languages/ScarScript.md) - ScarScript is an open-source programming language currently built in Go with a roadmap toward Rust and LLVM.
 - [SASS](Languages/SASS.md) - Sass is a preprocessor scripting language that is interpreted or compiled into Cascading Style Sheets. SassScript is the scripting language itself.
 - [Scala](Languages/Scala.md) - Scala is a strong statically typed general-purpose programming language which supports both object-oriented programming and functional programming.
 - [Scratch](Languages/Scratch.md) - Scratch is a high-level block-based visual programming language and website aimed primarily at children as an educational tool for programming.
