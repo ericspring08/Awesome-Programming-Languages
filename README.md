@@ -53,6 +53,7 @@ Please submit a issue [here](https://github.com/ericspring08/Awesome-Programming
 - [Solidity](Languages/Solidity.md) - Solidity is an object-oriented programming language for implementing smart contracts on various blockchain platforms, most notably, Ethereum.
 - [Swift](Languages/Swift.md) - Swift is a general-purpose, multi-paradigm, compiled programming language developed by Apple Inc. and the open-source community.
 - [TypeScript](Languages/TypeScript.md) - TypeScript is a free and open source programming language developed and maintained by Microsoft. It is a strict syntactical superset of JavaScript and adds optional static typing to the language.
+- [Unilingua](Languages/Unilingua.md) - Unilingua is an English-like language with a Python reference interpreter and translators to Python, JavaScript, TypeScript, Java, Rust, C and C++ that must agree on output and on errors. Source-available under SDUC, not OSI open source.
 - [V](Languages/V.md) - V is a simple, fast, safe, compiled. For developing maintainable software. I can be compiled into c and is known for having a small footprint.
 - [Vim Script](Languages/Vimscript.md) - Vimscript is a powerful scripting language that lets you modify and extend the Vim editor.
 - [Visual J++](Languages/VisualJPlusPlus.md) - Visual J++ is Microsoft's discontinued implementation of Java. Syntax, keywords, and grammatical conventions were the same as Java's.
